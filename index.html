@@ -1,1 +1,92 @@
-mime test
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#081426">
+<title>Taos Ski Valley · 3D AR Map</title>
+<meta name="description" content="View the Taos Ski Valley 3D map in augmented reality on iPhone or iPad.">
+<meta property="og:title" content="Taos Ski Valley · 3D AR Map">
+<meta property="og:image" content="poster.jpg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    background: radial-gradient(120% 80% at 50% 0%, #16304f 0%, #081426 60%, #050d1a 100%);
+    color: #e8eef5;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: calc(env(safe-area-inset-top) + 28px) 20px calc(env(safe-area-inset-bottom) + 28px);
+  }
+  main { width: 100%; max-width: 440px; display: flex; flex-direction: column; align-items: center; }
+  .eyebrow { font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #9fc3e6; margin: 0 0 6px; font-weight: 600; }
+  h1 { font-size: 30px; line-height: 1.15; margin: 0 0 6px; text-align: center; font-weight: 700; letter-spacing: -0.01em; }
+  .sub { margin: 0 0 20px; color: #b9cbe0; font-size: 16px; text-align: center; }
+  a.ar {
+    display: block;
+    width: 100%;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 18px 50px rgba(0,0,0,0.45), 0 0 0 1px rgba(255,255,255,0.08);
+    -webkit-tap-highlight-color: transparent;
+    transition: transform 0.15s ease;
+  }
+  a.ar:active { transform: scale(0.985); }
+  a.ar img { display: block; width: 100%; height: auto; }
+  .cta {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    width: 100%; margin-top: 18px; padding: 17px 20px;
+    border-radius: 16px; background: #ffffff; color: #0a2848;
+    font-size: 19px; font-weight: 650; text-decoration: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+    -webkit-tap-highlight-color: transparent;
+  }
+  .cta:active { transform: scale(0.985); }
+  .cta img.ico { width: 24px; height: 24px; display: block; }
+  .hint { margin: 16px 4px 0; text-align: center; font-size: 15px; line-height: 1.45; color: #c9d7e6; }
+  .steps { width: 100%; margin: 22px 0 0; padding: 16px 18px; border-radius: 16px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); }
+  .steps ol { margin: 0; padding-left: 22px; }
+  .steps li { font-size: 15px; line-height: 1.5; color: #d5e0ec; margin: 4px 0; }
+  .note { margin: 18px 4px 0; text-align: center; font-size: 13px; line-height: 1.5; color: #8fa6bf; }
+  .note a { color: #b9cbe0; }
+  .desktop { display: none; }
+  @media (hover: hover) and (pointer: fine) { .desktop { display: block; } }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Augmented Reality</p>
+  <h1>Taos Ski Valley 3D Map</h1>
+  <p class="sub">Place the mountain on your table</p>
+
+  <a class="ar" rel="ar" href="./Taos-Snow.usdz" aria-label="View the Taos Ski Valley 3D map in AR">
+    <img src="poster.jpg" width="1200" height="1500" alt="Taos Ski Valley 3D AR map. Tap to view in AR.">
+  </a>
+
+  <a class="cta" rel="ar" href="./Taos-Snow.usdz"><img class="ico" src="cube.png" width="24" height="24" alt="">
+    View in AR on iPhone
+  </a>
+
+  <p class="hint">Tap to open in AR Quick Look on iPhone or iPad in Safari, then point at a flat surface to place the 3D map.</p>
+
+  <div class="steps">
+    <ol>
+      <li>Tap <strong>View in AR</strong> and allow the download (about 42&nbsp;MB, so Wi-Fi is fastest).</li>
+      <li>Point your camera at a table or the floor and move slowly until the map appears.</li>
+      <li>Pinch to resize, drag to move, and twist with two fingers to rotate.</li>
+    </ol>
+  </div>
+
+  <p class="note desktop">On a computer, the AR button downloads the .usdz file. Open it on a Mac with Quick Look, or on an iPhone or iPad in Safari to place it in AR. <a href="./Taos-Snow.usdz" download>Download Taos-Snow.usdz</a></p>
+  <p class="note">If this page opened inside Messages, Instagram or another app, open it in Safari for AR.<br>Tabletop model, not for navigation or current lift status.</p>
+</main>
+</body>
+</html>
